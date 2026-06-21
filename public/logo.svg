@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f9e0e4" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8102E"/>
+      <stop offset="100%" stop-color="#8B0018"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9B0020"/>
+      <stop offset="100%" stop-color="#6B0015"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background glow -->
+  <ellipse cx="150" cy="150" rx="130" ry="130" fill="url(#bgGlow)"/>
+
+  <!-- Outer ring circle arc (not full circle - open at top right for wing) -->
+  <path d="M 150 30
+             A 120 120 0 1 0 255 85"
+        stroke="#8B0018" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- Shield bottom of circle -->
+  <path d="M 150 270
+             A 120 120 0 0 0 255 85"
+        stroke="#8B0018" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- Eagle head (left side of K) -->
+  <path d="M 85 85
+             C 78 78 72 70 76 62
+             C 80 54 90 52 98 56
+             C 104 52 112 50 118 55
+             C 125 48 130 45 132 50
+             C 134 55 128 62 122 65
+             C 126 70 128 78 124 84
+             C 120 90 110 92 102 90
+             C 96 95 86 94 82 88 Z"
+        fill="url(#bodyGrad)"/>
+
+  <!-- Eagle beak -->
+  <path d="M 76 62 C 68 58 65 65 70 68 C 73 70 78 68 76 62 Z" fill="#6B0015"/>
+
+  <!-- Eagle eye -->
+  <circle cx="100" cy="68" r="4" fill="#3a0008"/>
+  <circle cx="101" cy="67" r="1.5" fill="#ffffff" opacity="0.5"/>
+
+  <!-- Main K stem (vertical bar) -->
+  <path d="M 88 90 L 88 215 C 88 220 93 224 98 224 L 112 224 C 117 224 122 220 122 215 L 122 90 Z"
+        fill="url(#bodyGrad)"/>
+
+  <!-- K upper diagonal (eagle body merging into letter) -->
+  <path d="M 122 155 L 185 95 C 190 90 196 90 200 95 L 210 108 C 214 113 212 120 207 124 L 150 170 Z"
+        fill="url(#bodyGrad)"/>
+
+  <!-- K lower diagonal -->
+  <path d="M 122 162 L 205 215 C 210 219 210 226 205 229 L 192 236 C 187 239 181 237 177 232 L 105 178 Z"
+        fill="url(#bodyGrad)"/>
+
+  <!-- Wing top feathers -->
+  <path d="M 130 50
+             C 148 35 168 22 188 18
+             C 200 15 210 18 215 26
+             C 208 22 198 24 190 30
+             C 205 18 225 20 232 30
+             C 222 24 210 28 204 36
+             C 216 22 238 26 242 38
+             C 230 30 218 36 214 46
+             C 224 32 244 38 246 52
+             C 234 43 222 50 220 62
+             C 200 42 168 48 150 65
+             C 142 60 136 56 130 50 Z"
+        fill="url(#wingGrad)"/>
+
+  <!-- Wing inner detail -->
+  <path d="M 150 65 C 168 48 200 42 220 62 C 210 58 195 62 185 72 C 175 58 158 58 150 65 Z"
+        fill="#C8102E" opacity="0.5"/>
+
+  <!-- Tail feathers at bottom -->
+  <path d="M 95 218 C 88 228 82 238 90 244 C 96 238 98 228 100 220 Z" fill="url(#bodyGrad)"/>
+  <path d="M 108 222 C 104 233 102 244 110 248 C 114 241 114 231 112 222 Z" fill="url(#bodyGrad)"/>
+
+  <!-- KAFAATI DZ text -->
+  <text x="150" y="285"
+        font-family="Arial Black, Arial, sans-serif"
+        font-size="28"
+        font-weight="900"
+        fill="#8B0018"
+        text-anchor="middle"
+        letter-spacing="2">KAFAATI</text>
+  <text x="245" y="285"
+        font-family="Arial Black, Arial, sans-serif"
+        font-size="28"
+        font-weight="900"
+        fill="#C8102E"
+        text-anchor="middle"
+        letter-spacing="2">DZ</text>
+
+  <!-- Arabic text -->
+  <text x="150" y="320"
+        font-family="Arial, sans-serif"
+        font-size="22"
+        fill="#8B0018"
+        text-anchor="middle"
+        letter-spacing="1">كفاءاتي</text>
+</svg>

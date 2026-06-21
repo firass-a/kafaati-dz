@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f2937;
+  --brand-red: #C8102E;
+  --brand-red-dark: #9f1239;
+  --brand-green: #047857;
+  --brand-green-dark: #065f46;
+  --vitrine: #3e8a88;
+  --vitrine-dark: #2e6766;
+  --vitrine-deep: #224c4b;
+  --vitrine-soft: #ecf4f4;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .clients-carousel-slide {
+    animation: clients-slide-in 0.5s ease-out;
+  }
+}
+
+@keyframes journey-in {
+  from {
+    opacity: 0;
+    transform: translateY(2.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.journey-animate {
+  animation: journey-in 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes clients-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

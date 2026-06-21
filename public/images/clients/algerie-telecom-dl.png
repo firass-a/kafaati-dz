@@ -1,0 +1,1027 @@
+<!DOCTYPE HTML>
+<html class="no-js" lang="fr" dir="ltr" xmlns:og="http://ogp.me/ns#">
+    <head>
+		<!-- Google Tag Manager --> 
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+			new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+			j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+			'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-M65MFGS');</script> 
+	<!-- End Google Tag Manager -->
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="Content-Type" content="text/html;" charset="UTF-8">
+	<link rel="shortcut icon"  href="https://www.algerietelecom.dz/assets/front/img/favicon.png" />
+	<title>Algérie Télécom</title>
+	<meta name="keywords" content="" />	
+	<meta name="description" content="Site Algérie Telecom" />
+
+        <meta property="fb:app_id" content="1753710394852394"/>
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Algérie Télécom" />
+        <meta property="og:description" content="Site Algérie Telecom" />
+        <meta property="og:url" content="https://www.algerietelecom.dz/fr/" />
+        <meta property="og:site_name" content="Algérie Télécom" />
+        <meta property="og:image" content="https://www.algerietelecom.dz/docs/media/1/original/Agence-110.jpg" />
+         <script src="https://www.algerietelecom.dz/assets/front/js/jquery.js"></script>
+         <link rel="stylesheet" href="https://www.algerietelecom.dz/assets/front/css/at.css">
+			<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+        <link rel="stylesheet" type="text/css" href="https://www.algerietelecom.dz/assets/front/css/at.print.css" media="print" />
+        <link rel="stylesheet" type="text/css" href="https://www.algerietelecom.dz/assets/front/css/at-add.css" />
+
+    </head>
+<body>
+ <!-- Messenger Plugin de discussion Code -->
+
+    <div id="fb-root"></div>
+
+
+
+    <!-- Your Plugin de discussion code -->
+
+    <div id="fb-customer-chat" class="fb-customerchat">
+
+    </div>
+
+
+
+    <script>
+
+      var chatbox = document.getElementById('fb-customer-chat');
+
+      chatbox.setAttribute("page_id", "521549424529415");
+
+      chatbox.setAttribute("attribution", "biz_inbox");
+
+    </script>
+
+
+
+    <!-- Your SDK code -->
+
+    <script>
+
+      window.fbAsyncInit = function() {
+
+        FB.init({
+
+          xfbml            : true,
+
+          version          : 'v17.0'
+
+        });
+
+      };
+
+
+
+      (function(d, s, id) {
+
+        var js, fjs = d.getElementsByTagName(s)[0];
+
+        if (d.getElementById(id)) return;
+
+        js = d.createElement(s); js.id = id;
+
+        js.src = 'https://connect.facebook.net/ar_AR/sdk/xfbml.customerchat.js';
+
+        fjs.parentNode.insertBefore(js, fjs);
+
+      }(document, 'script', 'facebook-jssdk'));
+
+    </script>
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <header class="site-header">
+    <nav class="site-topbar" role="navigation">
+      <ul class="nav nav-secondary">
+	<li class="active">
+		<a href="https://www.algerietelecom.dz/fr/home" alt="Algérie Télécom">
+			Algérie Télécom		</a>
+	</li>
+	<li class="">
+		<a href="https://www.algerietelecom.dz/fr/particuliers" alt="Particuliers">
+			Particuliers		</a>
+	</li>
+	<li class="">
+		<a href="https://www.algerietelecom.dz/fr/entreprises" alt="Business">
+			Business		</a>
+	</li>
+	<li class="">
+		<a href="https://www.algerietelecom.dz/fr/produits" alt="Produits">
+			Produits		</a>
+	</li>
+</ul>
+<ul class="nav nav-links">
+	<li >
+		<a class="" href="https://store.at.dz/" alt="Store virtuel">
+										<img src="https://www.algerietelecom.dz/assets/front/img/store-virtuel.png" style="width: 25px; height:25px" />
+										<i class=""></i>
+						<span>Store virtuel</span>
+		</a>
+	</li>
+	<li >
+		<a class="" href="https://idoom-market.com.dz/" alt="Idoom Market">
+							<img src="https://www.algerietelecom.dz/assets/front/img/idoom_market_logomono.png" style="width: 20px; height:20px" />
+													<i class=""></i>
+						<span>Idoom Market</span>
+		</a>
+	</li>
+	<li >
+		<a class="" href="https://paiement.at.dz/index.php?p=voucher_internet&produit=in" alt="Paiement en ligne">
+													<img src="https://www.algerietelecom.dz/assets/front/img/e-paiement-logo.png" style="width: 40px; height:19px" />
+						<span>Paiement en ligne</span>
+		</a>
+	</li>
+	<li >
+		<a class="" href="https://client.at.dz" alt="Espace Client">
+													<i class="fa fa-user-circle-o"></i>
+						<span>Espace Client</span>
+		</a>
+	</li>
+</ul>    </nav>
+    <section class="site-navbar">
+      <button class="mobile-button" data-toggle="collapse" data-target="#mobile-menu"><span></span></button>
+      <div class="mobile-nav collapse" id="mobile-menu">
+        <form class="mobile-nav-search" action="https://www.algerietelecom.dz/fr/recherche" methode="GET" >
+            <input type="search" name="search" class="site-search-input" placeholder="Rechercher">
+            <button class="site-search-button"><i class="fa fa-search"></i></button>
+        </form>
+
+        <ul class="mobile-nav-menu" id="mobile-nav-primary">
+	<li>
+					<a href="https://www.algerietelecom.dz/fr/home" alt="Accueil">
+				<i class=""></i>
+				<span>Accueil</span>
+			</a>
+			</li>
+	<li>
+					<a href="#" data-toggle="collapse" data-target="#menu-19" alt="A propos de nous">
+				<span>A propos de nous</span>
+			</a>
+			<ul class="submenu collapse" id="menu-19">
+							<li><a href="https://www.algerietelecom.dz/fr/page/presentation-algerie-telecom-p2" alt="Algérie Télécom">
+					Algérie Télécom				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/page/mot-de-monsieur-le-directeur-general-par-interim-dalgerie-telecom-p335" alt="Mot de Monsieur le Président Directeur Général d'Algérie Télécom">
+					Mot de Monsieur le Président Directeur Général d'Algérie Télécom				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/page/presentation-du-groupe-telecom-algerie-p107" alt="Groupe Télécom Algérie">
+					Groupe Télécom Algérie				</a></li>
+						</ul>
+			</li>
+	<li>
+					<a href="#" data-toggle="collapse" data-target="#menu-293" alt="Services en Ligne">
+				<span>Services en Ligne</span>
+			</a>
+			<ul class="submenu collapse" id="menu-293">
+							<li><a href="https://www.algerietelecom.dz/fr/page/migration-p232" alt="Demande IDOOM Fibre">
+					Demande IDOOM Fibre				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/page/formulaire-de-signalisation-pour-les-clients-raccordes-a-la-fibre-optique-sans-mise-en-service-p315" alt="Mise en service fibre optique">
+					Mise en service fibre optique				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/page/trouver-votre-numero-de-fixe-p268" alt="Trouver mon numéro">
+					Trouver mon numéro				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/demande-na" alt="Demande en ligne">
+					Demande en ligne				</a></li>
+							<li><a href="https://paiement.algerietelecom.dz/index.php?p=voucher_internet&produit=in" alt="Paiement en ligne">
+					Paiement en ligne				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/trouver-mon-agence" alt="Trouver Mon Agence">
+					Trouver Mon Agence				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/derangements" alt="Signaler un dérangement">
+					Signaler un dérangement				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/page/formulaire-testez-votre-debit-p303" alt="Testez votre débit">
+					Testez votre débit				</a></li>
+							<li><a href="https://client.at.dz/fr" alt="Espace Client">
+					Espace Client				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/tester-eligibilite-modem-XGS-PON" alt="Test d'éligibilité modems XGS-PON">
+					Test d'éligibilité modems XGS-PON				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/page/cartes-p300" alt="Carte de recharge endommagée">
+					Carte de recharge endommagée				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/transfert-ligne" alt="Formulaire de transfert de ligne Téléphonique">
+					Formulaire de transfert de ligne Téléphonique				</a></li>
+						</ul>
+			</li>
+	<li>
+					<a href="https://paiement.algerietelecom.dz/index.php?p=voucher_internet&produit=in" alt="Paiement en ligne">
+				<i class=""></i>
+				<span>Paiement en ligne</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://store.at.dz/" alt="Store virtuel">
+				<i class=""></i>
+				<span>Store virtuel</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://idoom-market.com.dz/" alt="Idoom Market">
+				<i class=""></i>
+				<span>Idoom Market</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/fr/particuliers/week-end-boost-prod227" alt="WEEK-END Boost">
+				<i class=""></i>
+				<span>WEEK-END Boost</span>
+			</a>
+			</li>
+	<li>
+					<a href="#" data-toggle="collapse" data-target="#menu-20" alt="Espace Presse">
+				<span>Espace Presse</span>
+			</a>
+			<ul class="submenu collapse" id="menu-20">
+							<li><a href="https://www.algerietelecom.dz/fr/espace-presse/communiques-de-presse-type1" alt="Communiqués de presse">
+					Communiqués de presse				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/espace-presse/mise-en-demeure-type13" alt="Mise en demeure">
+					Mise en demeure				</a></li>
+						</ul>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/docs/document/autres/CATALOGUE-D-INTERCONNEXION-D-ALGERIE-TELECOM-2025-2026-14776.pdf" alt="Catalogue d'interconnexion">
+				<i class=""></i>
+				<span>Catalogue d'interconnexion</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/fr/page/horaires-douverture-de-nos-agences-commerciales-p144" alt="Horaires d'ouverture de nos agences commerciales">
+				<i class=""></i>
+				<span>Horaires d'ouverture de nos agences commerciales</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/fr/contact" alt="Nous contacter">
+				<i class="fa fa-envelope"></i>
+				<span>Nous contacter</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/fr/page/sondage-satisfaction-client-p150" alt="Sondages Satisfaction Client">
+				<i class=""></i>
+				<span>Sondages Satisfaction Client</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/fr/page/resultats-des-sondages-p188" alt="Résultats des Sondages Satisfaction Client">
+				<i class=""></i>
+				<span>Résultats des Sondages Satisfaction Client</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/fr/page/mentions-legales-p8" alt="Mentions légales">
+				<i class=""></i>
+				<span>Mentions légales</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/fr/page/politique-qualite-p279" alt="Politique qualité">
+				<i class=""></i>
+				<span>Politique qualité</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/docs/document/autres/Liste-des-entreprises-exclues-de-la-participation-a-tous-les-marches-aux-contrats-aux-commandes-et-aux-achats-d-Algerie-Telecom-Mise-a-jour-le-18062026-17428.pdf" alt="Liste des entreprises exclues">
+				<i class=""></i>
+				<span>Liste des entreprises exclues</span>
+			</a>
+			</li>
+	<li>
+					<a href="https://www.algerietelecom.dz/docs/document/autres/Politique-de-Protection-des-donnees-a-caractere-personnel-site-WEB-FR-V-1-13807.pdf" alt="Politique de Protection des Données à Caractère Personnel">
+				<i class=""></i>
+				<span>Politique de Protection des Données à Caractère Personnel</span>
+			</a>
+			</li>
+</ul>        <div class="mobile-nav-footer">
+            <div class="mobile-nav-secondary"></div>
+        </div>
+      </div>
+      <div class="site-lang dropdown">
+                    <a href="#" class="site-lang-item" data-toggle="dropdown"> FR <span class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                              <li><a href="https://www.algerietelecom.dz/ar">AR</a></li>
+                              <li><a href="https://www.algerietelecom.dz/ta">TA</a></li>
+                              <li><a href="https://www.algerietelecom.dz/en">EN</a></li>
+                        </ul>
+      </div>
+           
+      <form class="site-search" action="https://www.algerietelecom.dz/fr/recherche" methode="GET" >
+          <input type="search" name="search" class="site-search-input" placeholder="Rechercher">
+          <button class="site-search-button"><i class="fa fa-search"></i></button>
+      </form>
+      <a href="https://www.algerietelecom.dz/fr/" class="site-logo"><img src="https://www.algerietelecom.dz/assets/front/img/logo.svg"></a>
+      <ul class="nav nav-primary">
+	<li>
+		<a class="active" href="https://www.algerietelecom.dz/fr/home" alt="Accueil">
+			<i class=""></i>
+			<span>Accueil</span>
+		</a>
+			</li>
+	<li>
+		<a class="" href="https://www.algerietelecom.dz/fr/page/presentation-algerie-telecom-p2" alt="A propos de nous">
+			<i class=""></i>
+			<span>A propos de nous</span>
+		</a>
+					<ul class="submenu" id="menu-15">
+							<li><a href="https://www.algerietelecom.dz/fr/page/presentation-algerie-telecom-p2" alt="Algérie Télécom">
+					Algérie Télécom				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/page/mot-de-monsieur-le-directeur-general-par-interim-dalgerie-telecom-p335" alt="Mot de Monsieur le Président Directeur Général d'Algérie Télécom">
+					Mot de Monsieur le Président Directeur Général d'Algérie Télécom				</a></li>
+							<li><a href="https://www.algerietelecom.dz/fr/page/presentation-du-groupe-telecom-algerie-p107" alt="Groupe Télécom Algérie">
+					Groupe Télécom Algérie				</a></li>
+						</ul>
+			</li>
+	<li>
+		<a class="" href="https://www.algerietelecom.dz/fr/page/services-en-ligne-p321" alt="Services en Ligne">
+			<i class=""></i>
+			<span>Services en Ligne</span>
+		</a>
+			</li>
+	<li>
+		<a class="" href="https://www.algerietelecom.dz/fr/page/migration-p232" alt="Demande IDOOM Fibre">
+			<i class=""></i>
+			<span>Demande IDOOM Fibre</span>
+		</a>
+			</li>
+</ul>
+    </section>
+  </header>
+
+<section id="home-slider" class="carousel slide home-slider" data-ride="carousel">
+    <!-- Indicators -->
+    <ol class="carousel-indicators">
+        <li class="active" data-slide-to="0"></li><li class="" data-slide-to="1"></li><li class="" data-slide-to="2"></li><li class="" data-slide-to="3"></li><li class="" data-slide-to="4"></li><li class="" data-slide-to="5"></li><li class="" data-slide-to="6"></li><li class="" data-slide-to="7"></li><li class="" data-slide-to="8"></li><li class="" data-slide-to="9"></li><li class="" data-slide-to="10"></li><li class="" data-slide-to="11"></li><li class="" data-slide-to="12"></li><li class="" data-slide-to="13"></li><li class="" data-slide-to="14"></li><li class="" data-slide-to="15"></li><li class="" data-slide-to="16"></li><li class="" data-slide-to="17"></li>    </ol>
+    <!-- Wrapper for slides -->
+    <div class="carousel-inner" role="listbox">
+                    <div class="item active">
+                                                        <a href="https://skillscenter.algerietelecom.dz/fr/" alt="SKILLS CENTER SAIDA">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/saida-photo-de-coverture-800-450--4680.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/saida-photo-de-coiuverture-1600-450--4678.jpg"  alt="SKILLS CENTER SAIDA" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/espace-presse/algerie-telecom-recoit-le-prix-quality-achievements-award-2026-a-bruxelles-art12138" alt="Quality Achievements Award 2026">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/800-450-copie-4640.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/1600-450-copie-4634.jpg"  alt="Quality Achievements Award 2026" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.safqatic.dz/index.php" alt="SAFQATIC">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/800-450-copie-4574.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/1600-450-copie-4572.jpg"  alt="SAFQATIC" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/entreprises/ims-business-voice-prod300" alt="IMS Business Voice">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/ims-business-voice-800x450-4320.png">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/ims-business-voice-1600x450-4316.png"  alt="IMS Business Voice" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="/fr/particuliers/e-paiement-prod5" alt="E-Paiement">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/800-450-copie-3873.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/1600-450-copie-3872.jpg"  alt="E-Paiement" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/particuliers/programme-parrainage-prod268" alt="Parrainage">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/800-450-3773.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/1600-450-3772.jpg"  alt="Parrainage" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188" alt="MY IDOOM">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/Application-My-Idoom-d-Algerie-Telecom-2044.png">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/Application-My-Idoom-d-Algerie-Telecom-2043.png"  alt="MY IDOOM" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/produits/moalim-prod182" alt="MOUALIM">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/MOALIM-FR-800-450-fr-1955-4614.png">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/MOALIM-FR-1600-450-fr-1954-4612.png"  alt="MOUALIM" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/entreprises/tarification-preferentielle-startups-auto-entrepreneurs-prod263" alt="Tarification préférentielle pour les Startups et Auto-entrepreneurs">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/hostingg-2-800x450-3732.png">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/hostingg-2-1600x450-3731.png"  alt="Tarification préférentielle pour les Startups et Auto-entrepreneurs" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/produits/twinbox-prod223" alt="TWINBOX">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/twinbox-800x450-3720.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/twinbox-1600x450-3719.jpg"  alt="TWINBOX" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/particuliers/idoom-fibre-gamers-prod176" alt="Idoom Fibre Gamers">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/gamer-800-450--3061.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/gamer-1600-450-3062.jpg"  alt="Idoom Fibre Gamers" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/tester_debit" alt="Formulaire Testez votre débit !">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/test-de-bit-2-800-450-3573-3613.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/test-de-bit-2-1600-450-3572-3612.jpg"  alt="Formulaire Testez votre débit !" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/page/migration-p232" alt="Migration Fibre 2024">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/800x450-migration-2961.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/1600-450-migration-2960.jpg"  alt="Migration Fibre 2024" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/docs/document/autres/Politique-de-Protection-des-donnees-a-caractere-personnel-site-WEB-FR-V-1-13807.pdf" alt="Politique de Protection des Données à Caractère Personnel">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/politique-protection-donne-es-fr-800x450-3497.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/politique-protection-donne-es-fr-1600x450-ang-3496.jpg"  alt="Politique de Protection des Données à Caractère Personnel" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://algerietelecom.dz/fr/page/politique-qualite-p279" alt="Politique qualité">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/politique-qualite-fr-800x450-3186.jpg">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/poliyique-qualite-fr-1600x450-ang-3185.jpg"  alt="Politique qualité" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="https://www.algerietelecom.dz/fr/page/fikhidmatikoum-p216" alt="FIKHIDMATIKOUM">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/800-450-fi-khidmatikom-1--2523.png">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/1600-450-1--2522.png"  alt="FIKHIDMATIKOUM" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="/fr/page/sondage-satisfaction-client-p150" alt="Sondage Satisfaction Client">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/satisfaction-client-800-450-fr-1796.png">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/satisfaction-client-1600-450-fr-1795.png"  alt="Sondage Satisfaction Client" />                        </picture>
+                    </a>
+                                                </div>
+                                <div class="item ">
+                                                        <a href="/fr/page/resultats-des-sondages-p188" alt="Résultat du sondage">
+                        <picture>
+                                                    <source media="(max-width: 768px)" srcset="https://www.algerietelecom.dz/docs/media/media/1/original/sondage-idoom-fr-800-450-fr-1988.png">
+                                                    <img class="carousel-image" src="https://www.algerietelecom.dz/docs/media/media/1/original/sondage-idoom-fr-1600-450-fr-1987.png"  alt="Résultat du sondage" />                        </picture>
+                    </a>
+                                                </div>
+                        </div>
+
+    <!-- Controls -->
+    <a class="left carousel-control" href="#home-slider" role="button" data-slide="prev">
+        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+    </a>
+    <a class="right carousel-control" href="#home-slider" role="button" data-slide="next">
+        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+    </a>
+</section>
+
+
+<script type=text/javascript>
+function myRedirection(path) {
+    location.href = path;
+}
+</script> 
+
+<section class="section home-profile primary">
+    <ul class="nav nav-tabs">
+        <li class="active">
+            <a href="#js-private" data-toggle="tab">Particuliers</a>
+        </li>
+        <li>
+            <a href="#js-business" data-toggle="tab">Professionnels</a>
+        </li>
+    </ul>
+
+    <div class="tab-content">
+
+        <div id="js-private" class="section-content tab-pane active">
+            <div class="container"><div class="row">
+            	
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card active" onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/idoom-fixe-prod1')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">IDOOM Fixe</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-fixe-1462.png"  alt="IDOOM Fixe" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/idoom-fixe-prod1" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/idoom-fibre-prod50')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">IDOOM FIBRE</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-fibre-1465.png"  alt="IDOOM FIBRE" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/idoom-fibre-prod50" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/idoom-fibre-gamers-prod176')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Idoom Fibre Gamers</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-fibre-1465.png"  alt="Idoom Fibre Gamers" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/idoom-fibre-gamers-prod176" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/idoom-4g-lte-prod7')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">IDOOM 4G LTE</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-4glte-1--1495.png"  alt="IDOOM 4G LTE" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/idoom-4g-lte-prod7" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/idoom-adsl-prod3')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">IDOOM ADSL</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-adsl-1464.png"  alt="IDOOM ADSL" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/idoom-adsl-prod3" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/e-paiement-prod5')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">E-Paiement</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/e-paiment-02-1496.png"  alt="E-Paiement" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/e-paiement-prod5" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/rechargement-de-secours-prod48')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">IDOOMLY</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/1500-fix-2-1497.png"  alt="IDOOMLY" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/rechargement-de-secours-prod48" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/idoom-vdsl-prod173')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">IDOOM VDSL </h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-vdsl-logo-1911.png"  alt="IDOOM VDSL " />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/idoom-vdsl-prod173" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">MY IDOOM</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/Logo-My-Idoom-2039.png"  alt="MY IDOOM" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/week-end-boost-prod227')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">WEEK-END Boost</h4>
+                                                <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/week-end-boost-prod227" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                                
+                <div class="col-sm-4">
+
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/particuliers/programme-parrainage-prod268')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Programme parrainage</h4>
+                                                <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/particuliers/programme-parrainage-prod268" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+
+                            </div></div>
+        </div>
+        <div id="js-business" class="section-content tab-pane">
+            <div class="container"><div class="row">
+                
+                                <div class="col-sm-4" >
+                    <div class="product-card active" onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/idoom-fixe-pro-prod52')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Idoom Fixe</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-fixe-1462.png"  alt="Idoom Fixe" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/idoom-fixe-pro-prod52" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/tarification-preferentielle-startups-auto-entrepreneurs-prod263')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Tarification préférentielle pour les Startups et Auto-entrepreneurs</h4>
+                                                <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/tarification-preferentielle-startups-auto-entrepreneurs-prod263" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/certificat-ssl-prod258')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Certificat SSL Sectigo</h4>
+                                                <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/certificat-ssl-prod258" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/idoom-medium-business-prod248')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Idoom Medium Business</h4>
+                                                <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/idoom-medium-business-prod248" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/packs-infinity-ftth-pro-prod234')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Packs Infinity FTTH Pro</h4>
+                                                <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/packs-infinity-ftth-pro-prod234" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/pack-moohtarif-prod86')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Pack MOOHTARIF</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/moohtarif-1502.png"  alt="Pack MOOHTARIF" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/pack-moohtarif-prod86" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/idoom-fibre-pro-prod53')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Idoom Fibre Pro</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-fibre-1465.png"  alt="Idoom Fibre Pro" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/idoom-fibre-pro-prod53" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/idoom-adsl-pro-prod21')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Idoom Adsl Pro</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-adsl-1464.png"  alt="Idoom Adsl Pro" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/idoom-adsl-pro-prod21" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/evenement-a-la-demande-prod151')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Évènement à la demande</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/evenement-a-la-demande-fr-1820.png"  alt="Évènement à la demande" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/evenement-a-la-demande-prod151" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/packs-anti-ddos-prod145')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Packs Anti-DDoS</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/antiddos-LOGO-1-1736.png"  alt="Packs Anti-DDoS" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/packs-anti-ddos-prod145" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/packs-cybersecurite-prod142')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Packs cybersécurité</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/sheild-1717.png"  alt="Packs cybersécurité" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/packs-cybersecurite-prod142" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/iddom-4g-lte-prod20')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">IDOOM 4G Pro</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/idoom-4glte-1--1495.png"  alt="IDOOM 4G Pro" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/iddom-4g-lte-prod20" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/hebergement-de-sites-web-prod14')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">Offre VPS</h4>
+                        <img class="product-card-logo" src="https://www.algerietelecom.dz/docs/media/media/1/original/hebergergemnt-02-1506.png"  alt="Offre VPS" />                        <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/hebergement-de-sites-web-prod14" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                                <div class="col-sm-4" >
+                    <div class="product-card " onclick="myRedirection('https://www.algerietelecom.dz/fr/entreprises/smb-access-pro-prod251')">
+                        <a href="#" class="product-card-link"></a>
+                        <h4 class="product-card-title">SMB ACCESS PRO</h4>
+                                                <div class="product-card-content">
+                            <span class="product-card-unit"></span>
+                            <p class="product-card-desc"> </p>
+                        </div>
+                        <a href="https://www.algerietelecom.dz/fr/entreprises/smb-access-pro-prod251" class="btn product-card-button hollow">Je découvre</a>
+                    </div>
+                </div>
+                            </div></div>
+        </div>
+    </div>
+</section>
+
+ 
+	<section id="bloc_1" class="section gray section-post">
+    <h2 class="section-title text-center white">
+        <div class="container">Appels d'Offres</div>
+    </h2>
+    <div class="container-fluid">
+                    <div class="section-post-thumbnail right" style="background-image: url('https://www.algerietelecom.dz/docs/media/media/1/original/offres-4-4588.png');"></div>
+                <div class="section-post-content">
+            <div class="section-post-body">
+                <h3 xss="removed">Vous êtes chef d'entreprise et vous souhaitez sous-traiter avec Algérie Télécom ?</h3>
+<p xss="removed">N’hésitez pas à consulter la rubrique des appels d’offres et avis de consultations et ce afin de connaitre toute l’actualité de ces derniers, à savoir : les nouveaux appels d’offres et avis de consultations, les mises à jours, les infructuosités, les annulations, les prorogations…</p>                                <a href="http://www.safqatic.dz" class="btn btn-primary hollow">EN savoir plus</a>
+                            </div>
+        </div>
+    </div>
+</section> 
+	<section id="bloc_128" class="section gray section-post">
+    <h2 class="section-title text-center white">
+        <div class="container">Contactez-nous  </div>
+    </h2>
+    <div class="container-fluid">
+                    <div class="section-post-thumbnail right" style="background-image: url('https://www.algerietelecom.dz/docs/media/media/1/original/N12-3189.jpg');"></div>
+                <div class="section-post-content">
+            <div class="section-post-body">
+                <h3><strong>Contactez-nous au numéro 12 </strong></h3>
+<p>Algérie Télécom met à votre disposition le numéro 12 pour vous accompagner où que vous soyez. </p>
+<p>Pour toute demande d'information, d'assistance ou de réclamation, vous pouvez composer le 12 à partir de votre téléphone fixe (gratuit) ou mobile (4 DA/min).</p>
+<p>Notre service clientèle reste à votre disposition 7 jours sur 7, de 08h00 à 00h00.</p>                            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="site-map">
+        <div class="container">
+            <div class="row">
+                                    <div class="col-md-3 col-sm-6">
+                        <ul class="site-map-menu">
+                            <li class="site-map-title">A propos d’Algérie Télécom</li>
+                            
+                                                                                        <li><a href="https://www.algerietelecom.dz/fr/page/le-groupe-p2" alt="Présentation">
+                                    </i class=""></i>Présentation                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/page/mot-du-president-directeur-general-p335" alt="Mot de Monsieur le Président Directeur Général d'Algérie Télécom">
+                                    </i class=""></i>Mot de Monsieur le Président Directeur Général d'Algérie Télécom                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/page/mentions-legales-p8" alt="Mentions Légales">
+                                    </i class=""></i>Mentions Légales                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/contact" alt="Nous contacter">
+                                    </i class=""></i>Nous contacter                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/docs/document/autres/Politique-de-Protection-des-donnees-a-caractere-personnel-site-WEB-FR-V-1-13807.pdf" alt="Politique de Protection des Données à Caractère Personnel">
+                                    </i class=""></i>Politique de Protection des Données à Caractère Personnel                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/page/horaires-douverture-de-nos-agences-commerciales-p144" alt="Horaires d'ouverture de nos agences commerciales">
+                                    </i class=""></i>Horaires d'ouverture de nos agences commerciales                                </a></li>
+                                                                                </ul>
+                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                        <ul class="site-map-menu">
+                            <li class="site-map-title">Particuliers</li>
+                            
+                                                                                        <li><a href="https://www.algerietelecom.dz/fr/particuliers/idoom-fixe-prod1" alt="IDOOM FIXE">
+                                    </i class="particuliers"></i>IDOOM FIXE                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/particuliers/idoom-fibre-prod50" alt="IDOOM FIBRE">
+                                    </i class=""></i>IDOOM FIBRE                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/particuliers/idoom-adsl-prod3" alt="IDOOM ADSL">
+                                    </i class=""></i>IDOOM ADSL                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/particuliers/idoom-4g-lte-prod7" alt="IDOOM 4GLTE">
+                                    </i class=""></i>IDOOM 4GLTE                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/page/services-en-ligne-p321" alt="Services en Ligne">
+                                    </i class=""></i>Services en Ligne                                </a></li>
+                                                                                </ul>
+                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                        <ul class="site-map-menu">
+                            <li class="site-map-title">Business</li>
+                            
+                                                                                        <li><a href="https://www.algerietelecom.dz/fr/entreprises/idoom-fixe-professionnel-prod52" alt="Téléphonie Fixe">
+                                    </i class=""></i>Téléphonie Fixe                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/entreprises/idoom-fibre-professionnel-prod53" alt="IDOOM FIBRE">
+                                    </i class=""></i>IDOOM FIBRE                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/entreprises/startup-prod198" alt="Startup">
+                                    </i class=""></i>Startup                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/entreprises/pack-moohtarif-prod86" alt="Pack MOOHTARIF">
+                                    </i class=""></i>Pack MOOHTARIF                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/entreprises/visioconference-prod13" alt="Visioconférence">
+                                    </i class=""></i>Visioconférence                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/entreprises/hebergement-de-site-web-prod14" alt="Hébergement de site web">
+                                    </i class=""></i>Hébergement de site web                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/entreprises/centre-de-contacts-prod12" alt="Centre de Contacts">
+                                    </i class=""></i>Centre de Contacts                                </a></li>
+                                                                                </ul>
+                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                        <ul class="site-map-menu">
+                            <li class="site-map-title">Autres</li>
+                            
+                                                                                        <li><a href="https://www.algerietelecom.dz/fr/espace-presse" alt="Espace Presse">
+                                    </i class="fa fa-newspaper-o"></i>Espace Presse                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/docs/document/autres/CATALOGUE-D-INTERCONNEXION-D-ALGERIE-TELECOM-2025-2026-14776.pdf" alt="Catalogue d'interconnexion">
+                                    </i class=""></i>Catalogue d'interconnexion                                </a></li>
+                                                            <li><a href="http://www.safqatic.dz" alt="Appels d'offres">
+                                    </i class=""></i>Appels d'offres                                </a></li>
+                                                            <li><a href="http://www.safqatic.dz" alt="Avis de consultation">
+                                    </i class=""></i>Avis de consultation                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/fr/page/politique-qualite-p279" alt="Politique qualité">
+                                    </i class=""></i>Politique qualité                                </a></li>
+                                                            <li><a href="https://www.algerietelecom.dz/docs/document/autres/Liste-des-entreprises-exclues-de-la-participation-a-tous-les-marches-aux-contrats-aux-commandes-et-aux-achats-d-Algerie-Telecom-Mise-a-jour-le-18062026-17428.pdf" alt="Liste des entreprises exclues">
+                                    </i class=""></i>Liste des entreprises exclues                                </a></li>
+                                                                                </ul>
+                    </div>
+                            </div>
+        </div>
+    </div>
+    <div class="site-footer-bottom">
+        <div class="container">
+            <a href="#" class="site-logo"><img src="https://www.algerietelecom.dz/assets/front/img/logo.svg"></a>
+            <ul class="site-footer-links">
+                                <li class="copyright"><span>©  2026 Algérie Télécom</span></li>
+            </ul>
+            <ul class="social">
+                                    <li>
+						<a  target="_blank" href="http://www.facebook.com/algerietelecom/" alt="Facebook">
+							<i class="facebook fa-brands  fa-facebook-official"></i>
+						</a>
+					</li>
+                                    <li>
+						<a  target="_blank" href="https://twitter.com/Algerie_Telecom" alt="Twitter">
+							<i class="twitter fa-brands fa-x-twitter"></i>
+						</a>
+					</li>
+                                    <li>
+						<a  target="_blank" href="https://www.youtube.com/user/Tvalgerietelecom" alt="Youtube">
+							<i class="youtube fa-brands fa-youtube-play"></i>
+						</a>
+					</li>
+                                    <li>
+						<a  target="_blank" href="http://www.instagram.com/algerietelecom" alt="Instagram">
+							<i class="instagram fa-brands fa-instagram"></i>
+						</a>
+					</li>
+                                    <li>
+						<a  target="_blank" href="http://www.linkedin.com/company/algerie-telecom" alt="Linkedin">
+							<i class="linkedin fa-brands fa-linkedin-square"></i>
+						</a>
+					</li>
+                                    <li>
+						<a  target="_blank" href="https://www.tiktok.com/@algerietelecom_officiel?is_from_webapp=1&sender_device=pc" alt="TikTok">
+							<i class="fa-brands fa-tiktok"></i>
+						</a>
+					</li>
+                                    <li>
+						<a  target="_blank" href="https://www.threads.net/@algerietelecom" alt="Threads">
+							<i class="fa-brands fa-square-threads"></i>
+						</a>
+					</li>
+                				<li>
+					<a  target="_blank" href="https://1tik.social/page-view/cmk4c6m6403fc01kqnaxyp4lj" alt="1tik">
+						<img src="https://www.algerietelecom.dz/docs/media/1/original/1tik-logo1-a9e099fa-gris-4364.png" width="30px" height="30px" />
+					</a>
+				</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script src="https://www.algerietelecom.dz/assets/front/js/at.js"></script>
+
+<!-- Global Site Tag (gtag.js) - Google Analytics -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-110849395-1"></script>
+
+<script>
+
+  window.dataLayer = window.dataLayer || [];
+
+  function gtag(){dataLayer.push(arguments);}
+
+  gtag('js', new Date());
+
+  gtag('config', 'UA-110849395-1');
+
+</script>
+<script>
+	//.home-profile .nav-tabs
+	$( document ).ready(function() {
+		var result = $(".item.active img").css('height');
+		 $(".item").css("height", result);
+	});
+	window.onresize = function(event) {
+		var result = $(".item.active img").css('height');
+		 $(".item").css("height", result);
+		
+	};
+</script>
+</body>
+</html>
